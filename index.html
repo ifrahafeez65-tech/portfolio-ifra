@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ifra Hafeez Portfolio</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome CDN for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS for Floating Animation -->
+    <style>
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        /* Cursor blinking effect for typewriter */
+        .cursor-blink {
+            border-right: 2px solid white;
+            animation: blink 0.7s infinite;
+        }
+        @keyframes blink {
+            0% { border-color: white; }
+            50% { border-color: transparent; }
+            100% { border-color: white; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white m-0 p-0 font-sans">
+
+    <!-- HEADER (Sticky) -->
+    <header class="w-full py-6 sticky top-0 z-50 bg-gray-900 border-b-[0.5px] border-gray-700">
+        <div class="w-[80%] mx-auto flex flex-wrap justify-between items-center">
+            
+            <!-- Left: Name & Image -->
+            <div class="flex items-center gap-3 md:gap-4">
+                <img src="img/IFRA3.jpg" alt="Ifra Hafeez" class="w-10 h-10 md:w-12 md:h-12 rounded-full border-2 border-gray-500">
+                <div class="flex flex-col">
+                    <h1 id="ifra-name" class="text-lg md:text-[20px] font-bold tracking-wide transition-colors duration-700 cursor-pointer hover:text-purple-500">
+                        Ifra Hafeez
+                    </h1>
+                    <span class="text-[10px] md:text-[12px] text-gray-400 uppercase tracking-wider">Frontend Developer</span>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="block md:hidden text-white text-2xl focus:outline-none hover:text-cyan-400 transition">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Right: Navigation -->
+            <div id="nav-menu" class="hidden w-full md:w-auto md:block mt-4 md:mt-0 bg-[#111827] rounded-[20px] px-10 py-4 shadow-lg border border-gray-500 transition-all duration-300">
+                <nav>
+                    <ul class="flex flex-col md:flex-row items-center gap-4 md:gap-5 m-0 p-0 list-none text-sm font-medium">
+                        <li class="group"><a href="#home" class="flex items-center gap-2 text-gray-300 group-hover:text-cyan-400"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
+                        <li class="group"><a href="#about" class="flex items-center gap-2 text-gray-300 group-hover:text-cyan-400"><i class="fa-solid fa-user"></i><span>About</span></a></li>
+                        <li class="group"><a href="#experience" class="flex items-center gap-2 text-gray-300 group-hover:text-cyan-400"><i class="fa-solid fa-briefcase"></i><span>Experience</span></a></li>
+                        <li class="group"><a href="#skill" class="flex items-center gap-2 text-gray-300 group-hover:text-cyan-400"><i class="fa-solid fa-code"></i><span>Skill</span></a></li>
+                        <li class="group"><a href="#project" class="flex items-center gap-2 text-gray-300 group-hover:text-cyan-400"><i class="fa-solid fa-layer-group"></i><span>Project</span></a></li>
+                        <li class="group"><a href="#contact" class="flex items-center gap-2 text-gray-300 group-hover:text-cyan-400"><i class="fa-solid fa-envelope"></i><span>Contact</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="w-full pt-10 pb-20 md:pt-20 md:pb-24">
+        
+        <!-- Parent Div (Width 80%) -->
+        <div class="w-[60%] mx-auto flex flex-col md:flex-row items-center justify-evenly gap-10">
+            
+            <!-- LEFT CHILD: Text & Buttons -->
+            <div class="w-full md:w-1/2 flex flex-col items-start space-y-6">
+                
+                <!-- Animated Typewriter Text -->
+                <!-- The 'min-h' prevents layout shift before text appears -->
+               <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
+    Frontend <br>
+    <span class="text-cyan-400">Developer</span>
+</h1>
+                <!-- Paragraph -->
+               <p class="text-gray-400 text-xl md:text-2xl leading-relaxed max-w-lg">
+    Enhancing digital experiences that are smooth, scalable, and made to impress.
+</p>
+
+                <!-- Buttons -->
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <!-- Project Button -->
+                    <a href="#project" class="px-6 py-3 border border-gray-500 text-white font-semibold rounded-full hover:border-cyan-400 hover:text-cyan-400 transition transform hover:scale-105 flex items-center gap-2 shadow-[0_0_20px_#22D3EE]">
+                        <span>Projects</span>
+                        <i class="fa-solid fa-layer-group"></i>
+                    </a>
+
+                    <!-- Contact Button -->
+                    <a href="#contact" class="px-6 py-3 bg-cyan-500 text-black font-semibold rounded-full hover:bg-cyan-400 transition transform hover:scale-105 flex items-center gap-2 shadow-[0_0_20px_#22D3EE]">
+                        <span>Contact</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT CHILD: Image with Animation -->
+            <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+                <!-- Using a random vector illustration for demo. Replace src with your own image -->
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSlGKOu0zF5zQ8T2mnrXc1EgpSqfMD_pnT8Q&s" 
+                     alt="Developer Illustration" 
+                     class="w-full max-w-[400px] md:max-w-[500px] object-contain animate-float drop-shadow-2xl rounded-full">
+            </div>
+
+        </div>
+<!-- Section Wrapper -->
+<section class="relative w-full">
+
+  <!-- Your Section Content Here -->
+  <div class="w-4/5 mx-auto py-20">
+      <!-- section content -->
+  </div>
+
+  <!-- Sidebar (NOT sticky, NOT fixed) -->
+  <div class="absolute left-5 bottom-10 flex flex-col items-center gap-7 sm:hidden md:hidden lg:block hidden">
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/ifra-hafeez-02a39238a/" 
+         target="_blank" 
+         class="text-gray-400 hover:text-cyan-500 transition">
+          <i class="fa-brands fa-linkedin text-2xl"></i>
+      </a>
+      <div class="w-[1px] h-12 bg-[#22D3EE]"></div>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com"
+         target="_blank" 
+         class="text-gray-400 hover:text-cyan-500 transition">
+          <i class="fa-brands fa-instagram text-2xl"></i>
+      </a>
+      <div class="w-[1px] h-12 bg-[#22D3EE]"></div>
+
+      <!-- Facebook -->
+      <a href="https://www.facebook.com"
+         target="_blank" 
+         class="text-gray-400 hover:text-cyan-500 transition">
+          <i class="fa-brands fa-facebook text-2xl"></i>
+      </a>
+      <div class="w-[1px] h-12 bg-[#22D3EE]"></div>
+
+      <!-- GitHub -->
+      <a href="#" 
+         target="_blank" 
+         class="text-gray-400 hover:text-cyan-500 transition">
+          <i class="fa-brands fa-github text-2xl"></i>
+      </a>
+
+  </div>
+
+</section>
+
+
+    </section>
+
+
+<section id="about" class="w-full flex justify-center mt-20 mb-20 relative overflow-hidden">
+  <!-- Background Gradient -->
+  <div class="absolute inset-0 bg-[#111827] z-0"></div>
+  
+  <!-- Dot Overlay -->
+  <div class="absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.2)1px,transparent 1px)] bg-[length:20px_20px] z-10"></div>
+
+  <!-- Content -->
+  <div class="w-2/5 text-center relative z-20"> <!-- 40% width -->
+    <!-- Section Title -->
+    <h1 class="text-4xl font-bold mb-8 text-[#22D3EE] opacity-0 transform scale-90 transition-all duration-700 ease-out about-me-title">
+      About Me
+    </h1>
+
+    <!-- Intro / About Text -->
+    <p class="text-gray-500 text-lg leading-relaxed opacity-0 transform scale-90 transition-all duration-700 ease-out about-me-text">
+      Hello! I’m Ifra, a passionate front-end developer with experience in HTML, CSS, JavaScript, React JS, and Tailwind CSS. I create modern, responsive, and user-friendly websites and applications. I love turning ideas into beautiful, interactive web experiences. My goal is to craft code that is clean, efficient, and delightful for users.
+    </p>
+  </div>
+</section>
+    
+    <section class="bg-[#111827] py-16">
+  <div class="max-w-4xl mx-auto px-4 ">
+    <!-- Section Title -->
+<h1 id="experience" class="text-4xl md:text-6xl font-bold mb-8 text-center text-[#22D3EE] ">
+    Experience
+
+
+  </h1>  <!-- Resume Download Button -->
+   <div class="mt-12 text-center ">
+  <a href="img/Ifra Hafeez Resume.pdf" download 
+     id="downloadBtn"
+     class="inline-flex items-center px-6 py-3 bg-[#22D3EE] text-white font-semibold rounded  gap-2 shadow-[0_0_20px_#22D3EE] transform transition duration-300  hover:scale-105 hover:shadow-2xl rounded-full shadow-[0_0_20px_#22D3EE">
+    <!-- Download icon (using Unicode or Heroicons SVG) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 12v8m0 0l-4-4m4 4l4-4M12 4v8" />
+    </svg>
+    Resume Download
+  </a>
+</div>
+
+  <!-- Experience Section -->
+<div class="relative px-4 sm:px-8 lg:px-16 py-16">
+
+  <!-- Experience List -->
+  <div class="relative max-w-3xl mx-auto">
+    <!-- Vertical line -->
+    <div class="absolute left-8 sm:left-12 top-0 bottom-0 border-l-4 border-gray-300 sm:hidden hidden lg:block"></div>
+
+    <!-- Experience Item -->
+ 
+
+   
+
+    <div class="relative pl-20 mb-16">
+      <div class="absolute -left-2 sm:-left-2 top-4 w-4 h-4 bg-[#22D3EE] rounded-full  sm:hidden hidden lg:block"></div>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold mb-1 text-[#22D3EE]">Started Learning Web Development</h2>
+      <p class="text-gray-500 text-base sm:text-lg mb-3">SEP 2024</p>
+      <p class="text-white text-lg sm:text-xl">
+        My web development journey began with learning HTML, CSS, and JavaScript. I started building small projects and learning the basics of web development.
+      </p>
+    </div>
+
+
+
+
+       <div class="relative pl-20 mb-16">
+      <!-- Dot centered on line -->
+      <div class="absolute -left-2  top-4 w-4 h-4 bg-[#22D3EE] rounded-full  sm:hidden hidden lg:block"></div>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold mb-1 text-[#22D3EE]">Frontend Developer– Codesaa House</h2>
+      <p class="text-gray-500 text-base sm:text-lg mb-3">FEB 2025 </p>
+      <p class="text-white text-lg sm:text-xl">
+        Started my journey at CodeSaa where I learned core HTML and CSS. With guidance from Sir Saleem, 
+I built multiple beginner projects that helped me understand structure, layout, and styling 
+fundamentals.
+      </p>
+    </div>
+
+     <div class="relative pl-20 mb-16">
+      <div class="absolute -left-2 sm:-left-2 top-4 w-4 h-4 bg-[#22D3EE] rounded-full  sm:hidden hidden lg:block"></div>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold mb-1  text-[#22D3EE]">Modern Web Development– MicroTech</h2>
+      <p class="text-gray-500 text-base sm:text-lg mb-3">JUL 2025- PRESENT</p>
+      <p class="text-white text-lg sm:text-xl">
+      Learned Modern JavaScript and Tailwind CSS at MicroTech under the guidance of Sir Ahad.  
+Built multiple UI components and practiced real-world coding patterns.  
+Strengthened my frontend foundation with hands-on project exercises.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+  
+  </div>
+</section>
+
+<section id="skill" class="w-full py-16 opacity-0 translate-y-10 transition-all duration-700">
+  <div class="w-[60%] mx-auto">
+
+<h1 id="techTitle" class="text-4xl font-bold text-center mb-12 text-[#22D3EE]">
+  Tech Stack
+</h1>
+    <!-- ROW 1 -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-10">
+
+      <!-- HTML -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-blue-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">HTML</h3>
+      </div>
+
+      <!-- CSS -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-blue-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">CSS</h3>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-blue-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">JavaScript</h3>
+      </div>
+
+      <!-- React -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-blue-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">React JS</h3>
+      </div>
+
+      <!-- Node -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-blue-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">Node JS</h3>
+      </div>
+
+      <!-- Tailwind CSS -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-blue-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+       <img src="img/tailwind.png" alt="Tailwind CSS" class="w-12 h-12 mx-auto">
+
+        <h3 class="text-lg font-semibold">Tailwind</h3>
+      </div>
+
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+
+      <!-- Git -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-blue-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">Git</h3>
+      </div>
+
+      <!-- Redux -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-purple-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">Redux</h3>
+      </div>
+
+      <!-- Next JS -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-black transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+             class="w-12 mx-auto mb-2 invert">
+        <h3 class="text-lg font-semibold">Next JS</h3>
+      </div>
+
+      <!-- TypeScript -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-blue-600 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">TypeScript</h3>
+      </div>
+
+      <!-- Sass -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-pink-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg"
+             class="w-12 mx-auto mb-2">
+        <h3 class="text-lg font-semibold">Sass</h3>
+      </div>
+
+      <!-- Express -->
+      <div class="group p-4 rounded-lg border border-transparent hover:border-gray-500 transition text-center shadow bg-black hover:bg-[#111827] hover:shadow-[0_0_20px_#22D3EE]">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
+             class="w-12 mx-auto mb-2 invert">
+        <h3 class="text-lg font-semibold">Express</h3>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="project" class="w-full flex justify-center mt-20 mb-12">
+  <div class="w-[60%]">
+    <h1 class="text-4xl font-bold text-center mb-12 text-[#22D3EE]">Projects</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <!-- Card 1 -->
+      <div class="project-card opacity-0 translate-y-10 rounded-lg shadow-lg p-6 transition-all duration-700 ease-in-out outline-0 hover:outline hover:outline-1 hover:outline-[#22D3EE] hover:shadow-[0_0_20px_#22D3EE]">
+        <div class="h-58">
+          <img src="img/pro1.png" class="w-full h-full object-cover">
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-semibold mb-2">Project 1</h2>
+          <p class="text-gray-500 text-sm">YouDoFo is a modern dating app built using HTML, React JS, and CSS to create a responsive, interactive, and visually appealing user experience.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="project-card opacity-0 translate-y-10 rounded-lg shadow-lg p-6 transition-all duration-700 ease-in-out outline-0 hover:outline hover:outline-1 hover:outline-[#22D3EE] hover:shadow-[0_0_20px_#22D3EE]">
+        <div class="h-58">
+          <img src="img/pro2.png" class="w-full h-full object-cover">
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-semibold mb-2">Project 2</h2>
+          <p class="text-gray-500 text-sm">This dashboard is built using React JS, HTML, and Tailwind CSS to create a modern, responsive, and interactive workspace.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="project-card opacity-0 translate-y-10 rounded-lg shadow-lg p-6 transition-all duration-700 ease-in-out outline-0 hover:outline hover:outline-1 hover:outline-[#22D3EE] hover:shadow-[0_0_20px_#22D3EE]">
+        <div class="h-58">
+          <img src="img/pro3.png" class="w-full h-full object-cover">
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-semibold mb-2">Project 3</h2>
+          <p class="text-gray-500 text-sm">My portfolio showcases my journey as a developer and designer, highlighting projects that demonstrate my skills in HTML, CSS, React JS, Tailwind CSS, and front-end development.</p>
+        </div>
+      </div>
+
+ 
+       <!-- Card 4-->
+<div class="project-card opacity-0 translate-y-10 rounded-lg shadow-lg p-6 transition-all duration-700 ease-in-out outline-0 hover:outline hover:outline-1 hover:outline-[#22D3EE] hover:shadow-[0_0_20px_#22D3EE]">
+  <div class="h-58">
+    <img src="img/pro4.png" class="w-full h-full object-cover">
+  </div>
+  <div class="p-4 text-center">
+    <h2 class="text-xl font-semibold mb-2">Project 4</h2>
+    <p class="text-gray-500 text-sm">This Beauty Shop project is built using HTML, CSS, and JavaScript to create a modern, attractive, and fully responsive online shopping experience.</p>
+  </div>
+</div>
+
+<!-- Card 5-->
+<div class="project-card opacity-0 translate-y-10 rounded-lg shadow-lg p-6 transition-all duration-700 ease-in-out outline-0 hover:outline hover:outline-1 hover:outline-[#22D3EE] hover:shadow-[0_0_20px_#22D3EE]">
+  <div class="h-58">
+    <img src="img/pro5.png" class="w-full h-full object-cover">
+  </div>
+  <div class="p-4 text-center">
+    <h2 class="text-xl font-semibold mb-2">Project 5</h2>
+    <p class="text-gray-500 text-sm">This Tourism App is built using HTML, React JS, and Tailwind CSS to provide a modern, responsive, and interactive experience for travelers.</p>
+  </div>
+</div>
+
+<!-- Card 6 -->
+<div class="project-card opacity-0 translate-y-10 rounded-lg shadow-lg p-6 transition-all duration-700 ease-in-out outline-0 hover:outline hover:outline-1 hover:outline-[#22D3EE] hover:shadow-[0_0_20px_#22D3EE]">
+  <div class="h-58">
+    <img src="img/pro6.png" class="w-full h-full object-cover">
+  </div>
+  <div class="p-4 text-center">
+    <h2 class="text-xl font-semibold mb-2">Project 6</h2>
+    <p class="text-gray-500 text-sm">This Netflix Clone is built using HTML, React JS, CSS, and Tailwind CSS to recreate a modern, responsive, and interactive streaming platform interface.</p>
+  </div>
+</div>
+
+
+    <!-- Repeat similar structure for second row of cards -->
+  </div>
+</section>
+
+
+<h1 class = "text-center mt-[100px] text-[35px] font-[600] text-[#22D3EE]">Contact me</h1>
+
+<!-- Add Tailwind class for initial hidden state -->
+<section id="contact" class="w-full flex justify-center py-20 bg-[#111827]">
+  <div class="w-[60%] flex flex-col lg:flex-row gap-10 mt-[20px]">
+
+    <!-- Left Child (Info & Socials) -->
+    <div id="left-cards" class="lg:w-1/2 flex flex-col gap-10 opacity-0 translate-y-10 transition-all duration-1000 ">
+      <!-- Let's Connect -->
+      <div class="bg-black text-white p-8 rounded-xl shadow-lg hover:shadow-[0_0_20px_#22D3EE]">
+        <h1 class="text-3xl font-bold mb-4">Let's Connect</h1>
+        <div class="flex items-center gap-3">
+          <i class="fas fa-envelope text-blue-500"></i>
+          <span>yourmail@example.com</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <i class="fas fa-map-marker-alt text-red-500"></i>
+          <span>Your City, Country</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <i class="fas fa-phone text-green-500"></i>
+          <span>+1 234 567 890</span>
+        </div>
+      </div>
+
+      <!-- Follow My Journey -->
+      <div class="bg-black p-8 rounded-xl shadow-lg text-center hover:shadow-[0_0_20px_#22D3EE]">
+        <h2 class="text-3xl font-bold mb-4">Follow My Journey</h2>
+        <div class="flex justify-center gap-6 mt-6">
+          <a href="https://www.linkedin.com" target="_blank">
+            <div class="w-16 h-16 flex items-center justify-center bg-blue-700 text-white rounded-full hover:scale-110 transition-transform duration-300">
+              <i class="fab fa-linkedin text-2xl"></i>
+            </div>
+          </a>
+          <a href="https://github.com" target="_blank">
+            <div class="w-16 h-16 flex items-center justify-center bg-gray-800 text-white rounded-full hover:scale-110 transition-transform duration-300">
+              <i class="fab fa-github text-2xl"></i>
+            </div>
+          </a>
+          <a href="https://instagram.com" target="_blank">
+            <div class="w-16 h-16 flex items-center justify-center bg-gradient-to-r from-pink-500 via-purple-500 to-yellow-400 text-white rounded-full hover:scale-110 transition-transform duration-300">
+              <i class="fab fa-instagram text-2xl"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Child (Contact Form) -->
+    <div id="right-card" class="lg:w-1/2 bg-[#000000] p-8 rounded-xl shadow-lg opacity-0 translate-y-10 transition-all duration-1000 hover:shadow-[0_0_20px_#22D3EE]">
+      <h1 class="text-3xl font-bold mb-6">Start a Conversation</h1>
+      <form class="flex flex-col gap-4">
+        <input type="text" placeholder="Name" class="p-3 border border-[#273443] rounded-md focus:outline-none  bg-[#273443]" />
+        <input type="email" placeholder="Email" class="p-3 border border-[#273443] rounded-md focus:outline-none  bg-[#273443]" />
+        <input type="text" placeholder="Subject" class="p-3 border border-[#273443] rounded-md focus:outline-none  bg-[#273443]" />
+        <textarea placeholder="Message" rows="5" class="p-3 border border-[#273443] rounded-md focus:outline-none   bg-[#273443]"></textarea>
+        <button type="submit" class="bg-blue-500 text-white p-3 rounded-md hover:bg-blue-600 transition">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+<section><p></p></section>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
